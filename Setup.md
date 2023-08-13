@@ -1,10 +1,6 @@
-## Setup
-#### Prerequisites
-- A Jellyfin server
-	- Account on said server
-	- Jellyfin API key on said server
-- Discord
-- Imgur API key (image support without port forwarding)
+## Remember to read the [installation instructions](https://github.com/Radiicall/jellyfin-rpc/wiki/Installation) first if you haven't
+
+## Showing the config file
 
 A fully filled out config would look something like this
 
@@ -46,7 +42,6 @@ A fully filled out config would look something like this
 }
 ```
 
-
 but all of that isn't needed to make the code work, for that you'd only need this.
 
 ```
@@ -60,6 +55,8 @@ but all of that isn't needed to make the code work, for that you'd only need thi
 ```
 
 Not that much right? That's because there are defaults for most of these options, with this barebones config you wouldn't get any images but apart from that it's fully functional.
+
+## Instructions
 
 Now then, lets continue on with the setup
 
