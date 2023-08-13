@@ -44,7 +44,7 @@ Packages are maintained by [@Maxr1998](https://github.com/Maxr1998) and [@0xGing
 `$ cargo build --release`
 ###### Note: `--release` can be omitted if you don't want an optimized binary
 
-#### Install:
+#### Install
 
 `$ cargo install --path .`
 
