@@ -36,7 +36,7 @@ Packages maintained by me, [Radical](https://github.com/Radiicall)!
 ```
 # Import GPG key and enable the repository
 sudo rpm --import https://repo.radical.fun/rpm/gpgkey.pub
-echo -e "[jellyfin-rpc]\nname=Jellyfin-RPC\nbaseurl=https://repo.radical.fun/rpm/x86_64/\ngpgkey=https://repo.radical.fun/rpm/gpgkey.pub\nrepo_gpgcheck=1\npkg_gpgcheck=1\nenabled=1\nautorefresh=1\ntype=rpm-md" | sudo tee /etc/yum.repos.d/jellyfin-rpc.repo
+echo -e "[jellyfin-rpc]\nname=Jellyfin-RPC\nmetadata_expire=2d\nbaseurl=https://repo.radical.fun/rpm/x86_64/\ngpgkey=https://repo.radical.fun/rpm/gpgkey.pub\nrepo_gpgcheck=1\npkg_gpgcheck=1\nenabled=1" | sudo tee /etc/yum.repos.d/jellyfin-rpc.repo
 
 # Update DNF cache
 sudo dnf -q makecache -y --disablerepo="*" --enablerepo="jellyfin-rpc"
