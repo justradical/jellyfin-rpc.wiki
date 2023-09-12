@@ -72,7 +72,7 @@ This is for libraries/media types you don't want displaying on discord
 
 #### Media Types
 
-`media_types` accepts media types defined in the code, these currently include `episode`, `livetv`, `movie`, `music` and `audiobook`.
+`media_types` accepts media types defined in the code, these currently include `episode`, `livetv`, `movie`, `music`, `book` and `audiobook`.
 
 ##### Example
 
