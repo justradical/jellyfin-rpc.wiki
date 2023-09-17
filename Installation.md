@@ -30,7 +30,7 @@ Packages are maintained by [@Maxr1998](https://github.com/Maxr1998) and [@0xGing
 
 ## RPM
 
-Packages maintained by me, [Radical](https://github.com/Radiicall)!
+Packages maintained by me, [@Radiicall](https://github.com/Radiicall)!
 
 ### DNF-based Distributions (Fedora, RHEL, Rocky, etc.)
 ```
