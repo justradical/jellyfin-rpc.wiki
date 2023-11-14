@@ -12,6 +12,15 @@ You might have to open a PowerShell window and execute it manually with python l
 
 The installer goes through all of the config options and installs the binary, it works on Windows, macOS and Linux.
 
+## Crates.io
+
+#### Prerequisites
+- [rustup](https://rustup.rs)
+
+Run this command from a terminal:
+
+`$ cargo install jellyfin-rpc-cli`
+
 ## Arch User Repository
 
 Packages are maintained by [@Maxr1998](https://github.com/Maxr1998) and [@0xGingi](https://github.com/0xGingi)
