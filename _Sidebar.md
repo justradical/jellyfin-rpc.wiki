@@ -1,5 +1,8 @@
 * [Config](https://github.com/Radiicall/jellyfin-rpc/wiki/Config)
   * [Jellyfin](https://github.com/Radiicall/jellyfin-rpc/wiki/Jellyfin)
+    - [Blacklist](https://github.com/Radiicall/jellyfin-rpc/wiki/Blacklist)
+    - [Music](https://github.com/Radiicall/jellyfin-rpc/wiki/Music)
   * [Discord](https://github.com/Radiicall/jellyfin-rpc/wiki/Discord)
+    - [Buttons](https://github.com/Radiicall/jellyfin-rpc/wiki/Buttons)
   * [Imgur](https://github.com/Radiicall/jellyfin-rpc/wiki/Imgur)
   * [Images](https://github.com/Radiicall/jellyfin-rpc/wiki/Images)
