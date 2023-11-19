@@ -1,5 +1,6 @@
 * [Home](https://github.com/Radiicall/jellyfin-rpc/wiki/Home)
 * [Installation](https://github.com/Radiicall/jellyfin-rpc/wiki/Installation)
+  * [Setup](https://github.com/Radiicall/jellyfin-rpc/wiki/Setup)
 * [Frequently Asked Questions](https://github.com/Radiicall/jellyfin-rpc/wiki/Frequently-Asked-Questions)
 * [Config](https://github.com/Radiicall/jellyfin-rpc/wiki/Config)
   * [Jellyfin](https://github.com/Radiicall/jellyfin-rpc/wiki/Jellyfin)
