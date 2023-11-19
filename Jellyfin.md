@@ -25,3 +25,19 @@ The username variable supports both strings and arrays, this is in-case you have
 `"username": "myuser"`
 
 `"username": ["myuser", "myotheruser"]`
+
+## Self Signed Certificates
+
+If you're using a self signed certificate for HTTPS connections then you need to enable them in the config file
+
+### Example
+
+`"self_signed_cert": true`
+
+### Default
+
+`"self_signed_cert": false`
+
+## [Music](https://github.com/Radiicall/jellyfin-rpc/wiki/Music)
+
+## [Blacklist](https://github.com/Radiicall/jellyfin-rpc/wiki/Blacklist)
