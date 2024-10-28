@@ -1,5 +1,15 @@
 ## Remember to read the [installation instructions](https://github.com/Radiicall/jellyfin-rpc/wiki/Installation) first if you haven't
 
+## Config file location
+
+Default config path depends on OS
+
+Windows: `%appdata%\jellyfin-rpc\main.json`
+
+Linux/macOS: `~/.config/jellyfin-rpc/main.json`
+
+Config file can also be specified with `--config` or `-c`
+
 ## Showing the config file
 
 A fully filled out config would look something like this
