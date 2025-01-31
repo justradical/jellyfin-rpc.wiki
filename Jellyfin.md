@@ -116,13 +116,13 @@ In each section, there are two settings `display` and `separator`. `display` con
 
 ## `movies`
 
-- {title} - movie title
-- {genres} - genres, comma-separated
-- {year} - movie release year
-- {critic-score} - RT critic score
-- {community-score} - RT community score
-- {version} - Jellyfin-RPC version, used for default image_text
-- {sep} - separator
+- `{title}` - movie title
+- `{genres}` - genres, comma-separated
+- `{year}` - movie release year
+- `{critic-score}` - RT critic score
+- `{community-score}` - RT community score
+- `{version}` - Jellyfin-RPC version, used for default image_text
+- `{sep}` - separator
 
 # Misc Settings (Optional)
 
