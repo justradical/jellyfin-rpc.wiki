@@ -1,6 +1,6 @@
 ## Application ID
 
-This is the application ID used for displaying content; changing this will allow you to change the "Jellyfin" title in Discord. You can make a new app here: [](https://discord.com/developers/applications).
+This is the application ID used for displaying content; changing this will allow you to change the "Jellyfin" title in Discord. You can make a new app here: https://discord.com/developers/applications.
 
 ### Default
 
