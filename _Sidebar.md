@@ -8,5 +8,4 @@
     * [Blacklist](https://github.com/Radiicall/jellyfin-rpc/wiki/Blacklist)
   * [Discord](https://github.com/Radiicall/jellyfin-rpc/wiki/Discord)
     * [Buttons](https://github.com/Radiicall/jellyfin-rpc/wiki/Buttons)
-  * [Imgur](https://github.com/Radiicall/jellyfin-rpc/wiki/Imgur)
   * [Images](https://github.com/Radiicall/jellyfin-rpc/wiki/Images)
