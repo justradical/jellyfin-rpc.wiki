@@ -97,7 +97,7 @@ http(s)://your_jellyfin_url/web/#!/apikeys.html
 
 ### Jellyfin User Token
 
-Alternatively, if you don't have administrator access to the Jellyfin server in question, you may use a user token instead, there's many methods for obtaining a user token, but none of them are "simple", and is therefore not recommenced for "casual" users.
+Alternatively, if you don't have administrator access to the Jellyfin server in question, you may use a user token instead, there's many methods for obtaining a user token, but none of them are "simple", and is therefore not recommended for "casual" users.
 
 The easiest way of obtaining your token is by fetching it directly from your browser storage, Firefox and other gecko based browsers allows you to do this by pressing shift+f9 whilst on your Jellyfin website, navigate to Local Storage, then to the entry named after your endpoint. You should now see a stored object named "jellyfin_credentials", which will contain your user token, or "AccessToken" within it, simply paste this into your main.json config, and everything should work as they would with an API key.
 
